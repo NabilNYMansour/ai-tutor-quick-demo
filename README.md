@@ -2,7 +2,8 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
+1. Copy `.env.example` to `.env.local` and set `OPENAI_API_KEY` (and optionally `OPENAI_API_MODEL`, default `gpt-4o-mini`).
+2. Run the development server:
 
 ```bash
 npm run dev
